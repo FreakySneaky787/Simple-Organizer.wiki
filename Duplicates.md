@@ -25,6 +25,7 @@ The log tells you how many files were skipped and why. On very large folders the
 
 Files go to the **Recycle Bin / Trash** and can be restored from there. Nothing is permanently deleted:
 
+- Before a file is trashed, Simple Organizer checks that a copy you keep still exists with the same size. If it was deleted or changed since the scan, the file stays in place.
 - Files on **network drives** have no Recycle Bin and are left in place (with a message).
 - If Windows wants to delete a file permanently (e.g. too large for the Recycle Bin), it asks first — the question appears above Simple Organizer.
 - On Linux, `gio trash` or `trash-put` is used; otherwise Simple Organizer uses the freedesktop.org Trash directly (on USB sticks and other partitions the drive's own `.Trash-<uid>` folder).

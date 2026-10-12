@@ -42,8 +42,8 @@ Example: `holiday.heic` → `Images/Photos/holiday.heic`, `setup.exe` → `Progr
 |---|---|---|
 | System files | `desktop.ini`, `Thumbs.db`, `.DS_Store`, `.directory`, files with the Windows *System* attribute | Moving them breaks folder icons and views |
 | Shortcuts | `.lnk`, `.url`, `.desktop`, `.webloc` | Moving them would empty your Desktop |
-| Downloads in progress | `.crdownload`, `.part`, `.partial`, `.download`, `.opdownload`, `.!ut`, `.!qb` | The download would break |
-| Temporary files | `.tmp`, `.temp`, Office lock files `~$Report.docx` | A program still has them open |
+| Downloads in progress | `.crdownload`, `.part`, `.partial`, `.download`, `.opdownload`, `.!ut`, `.!qb` — and the file the download will become (Firefox creates it empty at the start) | The download would break |
+| Temporary files | `.tmp`, `.temp`, lock files of Microsoft Office (`~$Report.docx`) and LibreOffice (`.~lock.Report.odt#`) | A program still has them open |
 | Hidden files | dot-files, files with the Windows *Hidden* attribute | Only moved when **Include hidden files** is on |
 | Simple Organizer itself | `simple_organizer.exe` | The folder it sits in is organised normally |
 

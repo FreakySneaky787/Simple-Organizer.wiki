@@ -16,6 +16,7 @@ Runs can be undone **in any order**: if a newer run moved a file again, Undo fol
 
 - The newest **20 manual** and the newest **20 automatic** runs stay undoable — counted separately, so a busy schedule cannot push your manual runs out.
 - Older runs are moved to `history/trimmed/` (up to 200) and are no longer listed, but Undo still uses them to follow files they moved.
+- A run file that is damaged (no longer valid JSON) is not listed. **Undo last** moves it to `history/damaged/` and undoes the newest readable run instead.
 - The log warns when a manual run drops out of the list.
 
 ## Good to know

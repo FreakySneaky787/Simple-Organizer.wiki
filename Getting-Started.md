@@ -2,7 +2,7 @@
 
 ## Your first run
 
-1. **Start Simple Organizer.** The last folder you used is selected automatically (the first time: your `Downloads` folder).
+1. **Start Simple Organizer.** The last folder you used is selected automatically (the first time: your `Downloads` folder — also when it was moved to another drive or has a localised name).
 2. **Choose a folder** with **Browse…** at the top. If drag-and-drop is available, you can also drop a folder on the path field (see [[Building from Source]]).
 3. **Scan** (`Ctrl+R`). Nothing is moved yet. The **Preview** tab lists every file that would move and its destination folder.
 4. **Check the preview.** Right-click a row to open the source or destination folder, or to copy a path.
@@ -41,4 +41,4 @@ Shortcuts also work with Caps Lock on. They do nothing while a task is running o
 - **Nothing is deleted or overwritten.** If a file with the same name already exists in the destination, the moved file gets a `_1`, `_2` … suffix.
 - **One task at a time.** While a scan or move is running, all other buttons are disabled.
 - **Closing during a task** waits until the task has finished, so no file is left without an undo record.
-- Some files are **never moved**: system files, shortcuts, Office lock files and downloads that are still running — see [[Categories and File Types]].
+- Some files are **never moved**: system files, shortcuts, Office and LibreOffice lock files and downloads that are still running — see [[Categories and File Types]].

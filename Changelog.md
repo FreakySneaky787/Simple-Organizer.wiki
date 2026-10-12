@@ -2,6 +2,24 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.4.5 — Bug-fix release
+
+Fixes #52 – #64.
+
+- `rules.json` saved as ANSI or UTF-16 no longer stops the app from starting; it is backed up instead
+- `rules.json` / `settings.json` with a byte order mark (Notepad, PowerShell) are read correctly
+- Read-only files can be moved to another drive, and never leave a second copy behind
+- Drives that cannot store timestamps (FAT, exFAT, network shares) no longer make moves fail
+- A damaged history file no longer blocks **Undo last**
+- File systems without file locking no longer report "already running"
+- Junctions are never followed, also with Python 3.11
+- Trash only removes a duplicate if the copy you keep still exists
+- No freeze after trashing many duplicates
+- Extension rules accept `.pdf` and `*.pdf`; lists like `pdf, docx` are refused
+- LibreOffice lock files and the empty placeholder of a running Firefox download are left alone
+- A message on top of a dialog no longer makes the main window clickable
+- First start opens the real Downloads folder, also when it was moved or has a localised name
+
 ## v3.4.4 — Bug-fix release
 
 Fixes #29 – #51.

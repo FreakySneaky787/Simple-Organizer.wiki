@@ -18,7 +18,7 @@ Rules send files to a folder of your choice **before** the normal sorting by ext
 
 | Condition | Value example | Matches |
 |---|---|---|
-| `extension` | `pdf`, `tar.gz` | Files with that extension (multi-part extensions work) |
+| `extension` | `pdf`, `tar.gz` | Files with that extension (multi-part extensions work). `.pdf` and `*.pdf` mean the same; one extension per rule |
 | `name_pattern` | `invoice_*.pdf`, `*.log` | Wildcard match on the file name, case-insensitive |
 | `min_size_mb` | `100` | Files of at least 100 MB |
 | `max_size_mb` | `10` | Files of at most 10 MB |
@@ -58,4 +58,4 @@ Rules do not use sub-categories: a rule's target folder is used as it is.
 
 ## Where rules are stored
 
-In `rules.json` — see [[Data and Settings]]. If the file cannot be read for a moment (e.g. locked by a sync client), scans stop with a message instead of sorting without your rules. A damaged file is backed up to `rules_corrupt_<time>.json`; if even that is impossible, the Rules tab refuses to save so the file is never overwritten.
+In `rules.json` — see [[Data and Settings]]. If the file cannot be read for a moment (e.g. locked by a sync client), scans stop with a message instead of sorting without your rules. The file is read as UTF-8 (a byte order mark, as Notepad or PowerShell may write it, is fine). A damaged file — not valid JSON, or saved in another encoding — is backed up to `rules_corrupt_<time>.json`; if even that is impossible, the Rules tab refuses to save so the file is never overwritten.

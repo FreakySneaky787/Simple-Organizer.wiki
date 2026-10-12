@@ -8,6 +8,7 @@
 | Rules | `%APPDATA%\simple_organizer\rules.json` | `$XDG_CONFIG_HOME/simple_organizer/rules.json` |
 | Undo history | `%APPDATA%\simple_organizer\history\` | `$XDG_DATA_HOME/simple_organizer/history/` |
 | Older runs (for following files) | `...\history\trimmed\` | `.../history/trimmed/` |
+| Damaged run files | `...\history\damaged\` | `.../history/damaged/` |
 | Staging area | `%APPDATA%\simple_organizer\staging\` | `$XDG_DATA_HOME/simple_organizer/staging/` |
 | Staging list | `%APPDATA%\simple_organizer\staging_manifest.json` | `$XDG_DATA_HOME/simple_organizer/staging_manifest.json` |
 | Error report | `%APPDATA%\simple_organizer\error.log` | `$XDG_DATA_HOME/simple_organizer/error.log` |

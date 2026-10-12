@@ -6,7 +6,7 @@ Simple Organizer is built around one promise: **no file is ever lost.** This pag
 |---|---|
 | **No deletion** | Files are only moved. Duplicates go to the Recycle Bin / Trash, never deleted directly; drives without a Recycle Bin are refused or Windows asks first |
 | **No overwriting** | Name conflicts get a `_1`, `_2` … suffix; copies across drives refuse to overwrite an existing file |
-| **No stray copies** | A move to another drive that cannot delete the original removes its copy again |
+| **No stray copies** | A move to another drive that cannot delete the original removes its copy again (also for read-only files) |
 | **Everything can be undone** | Every run is recorded and can be undone, in any order — see [[Undo and History]] |
 | **Undo record survives crashes** | History and staging list are written while files move, atomically |
 | **Closing is safe** | Closing during a task waits until it has finished |
