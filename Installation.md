@@ -27,7 +27,7 @@ Since v3.5.0 every release has a Debian package (`simple-organizer_3.5.0_all.deb
 sudo apt install ./simple-organizer_3.5.0_all.deb
 ```
 
-Simple Organizer is then in the app menu (*Utilities*) and starts with `simple-organizer`. To update, install the newer package the same way; to remove it: `sudo apt remove simple-organizer` (your settings, rules and history stay in your home folder, see [[Data and Settings]]). From **Simple OS** 1.0.4 on it is preinstalled and updated with the system.
+Simple Organizer is then in the app menu (*Utilities*) and starts with `simple-organizer`. To update, install the newer package the same way; to remove it: `sudo apt remove simple-organizer` (your settings, rules and history stay in your home folder, see [[Data and Settings]]). It works the same way on **Simple OS**.
 
 ### Other distributions — from source
 
