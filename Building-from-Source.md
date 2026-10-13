@@ -44,6 +44,18 @@ py -m PyInstaller --onefile --windowed --name simple_organizer ^
 
 The result is in `dist/`. `icon.png` and `icon.ico` are part of the repository; without them the app still works and draws its own window icon.
 
+## Debian package
+
+```bash
+python3 packaging/build_deb.py        # -> dist/simple-organizer_<version>_all.deb
+```
+
+Pure Python, so it also works on Windows. `packaging/test_deb.sh` checks the package in a clean Debian 12 (lintian, install, start on a virtual screen, scan / organize / undo / trash, removal); GitHub Actions runs it on every push and attaches the package to every release:
+
+```bash
+docker run --rm -v "$PWD:/src" -w /src debian:bookworm sh packaging/test_deb.sh dist/simple-organizer_*_all.deb
+```
+
 ## Tests
 
 The regression tests of every release are in `tests/` — core suites without a window and GUI suites that drive the real app. They use temporary folders and a temporary `APPDATA` only:

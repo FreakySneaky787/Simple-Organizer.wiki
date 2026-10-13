@@ -19,7 +19,19 @@ Simple Organizer runs only once at a time. Starting it a second time brings the 
 
 ## Linux
 
-There is no prebuilt Linux binary on GitHub at the moment. Simple Organizer runs directly from source and only needs **Python 3.11+ with Tkinter**:
+### Debian, Ubuntu, Simple OS — the .deb package
+
+Since v3.5.0 every release has a Debian package (`simple-organizer_3.5.0_all.deb`, plus its `.sha256`). It needs Debian 12 / Ubuntu 22.04 or newer and installs `python3-tk` along with it:
+
+```bash
+sudo apt install ./simple-organizer_3.5.0_all.deb
+```
+
+Simple Organizer is then in the app menu (*Utilities*) and starts with `simple-organizer`. To update, install the newer package the same way; to remove it: `sudo apt remove simple-organizer` (your settings, rules and history stay in your home folder, see [[Data and Settings]]). On **Simple OS** it is already installed and updated with the system.
+
+### Other distributions — from source
+
+Simple Organizer runs directly from source and only needs **Python 3.10+ with Tkinter**:
 
 ```bash
 # Fedora / Bazzite

@@ -18,6 +18,7 @@ Fixes #65 – #76, adds #77 – #80.
 - "Open destination folder" only when the folder exists; corrected tooltip and Commit text
 - About twice as fast to start; `Ctrl+1`–`Ctrl+4`, `F5`
 - Regression tests in the repository, GitHub Actions on Windows (Python 3.11 and newest)
+- Debian package (`.deb`) for Debian 12+, Ubuntu and Simple OS, tested in Debian 12 on every push
 
 ## v3.4.5 — Bug-fix release
 
