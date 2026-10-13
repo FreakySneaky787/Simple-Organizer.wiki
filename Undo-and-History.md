@@ -4,11 +4,11 @@ Every organise run (and every committed staging run) is recorded, so it can be r
 
 ## Undo the last run
 
-**Undo last** (`Ctrl+Z`) moves every file of the newest run back to where it was, after a confirmation.
+**Undo last** (`Ctrl+Z`) moves every file of the newest run back to where it was. The confirmation names the run: date, number of files and folder.
 
 ## Undo an older run
 
-**History…** lists the undoable runs, newest first, with date, time (local time) and number of files. Automatic runs from [[Auto-Organize]] are marked *automatic*. Select a run and press **Undo selected** (or double-click it), then confirm.
+**History…** lists the undoable runs, newest first, with date and time (local time), number of files and **folder**. All folders share one history, so the folder column tells the runs apart; **Open folder** opens it. Automatic runs from [[Auto-Organize]] are marked *automatic*. Select a run and press **Undo selected** (or double-click it), then confirm.
 
 Runs can be undone **in any order**: if a newer run moved a file again, Undo follows the file to where it is now and restores it to its original place.
 
@@ -26,6 +26,7 @@ Runs can be undone **in any order**: if a newer run moved a file again, Undo fol
 - **Missing files** — a file you deleted or moved yourself after the run is skipped and named in the log.
 - **Empty folders** — category folders created by the run are removed again if they are empty after the undo.
 - **Crash-safe** — the history is written while files are being moved, so even a crash or power cut leaves an undo record for everything moved so far.
+- **Auto-organize** — after undoing a run in the folder that Auto-organize watches, you are asked whether to pause it, so it does not sort the files again.
 - **Clock-independent** — runs are numbered; a wrong or jumping system clock (e.g. dual boot) cannot change their order.
 
 Runs are stored in the `history/` folder — see [[Data and Settings]].

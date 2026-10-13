@@ -15,6 +15,8 @@ A scan only plans — nothing is moved until you press **Organize**. The **Previ
 
 Values outside the allowed range are corrected automatically; an empty field falls back to the last valid value. All options are remembered.
 
+Changing an option after a scan clears the preview (the limits only for recursive scans) — scan again, so Organize never uses an outdated plan.
+
 ## Recursive scans
 
 With **Scan subdirectories**, files from all sub-folders are moved into the category folders **at the top** of the scanned folder (e.g. `Projects/old/photo.jpg` → `Images/photo.jpg`). Keep that in mind for folders whose structure you want to keep.

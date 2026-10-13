@@ -11,7 +11,9 @@
 | Damaged run files | `...\history\damaged\` | `.../history/damaged/` |
 | Staging area | `%APPDATA%\simple_organizer\staging\` | `$XDG_DATA_HOME/simple_organizer/staging/` |
 | Staging list | `%APPDATA%\simple_organizer\staging_manifest.json` | `$XDG_DATA_HOME/simple_organizer/staging_manifest.json` |
-| Error report | `%APPDATA%\simple_organizer\error.log` | `$XDG_DATA_HOME/simple_organizer/error.log` |
+| Error report | `%APPDATA%\simple_organizer\error.log` (older part: `error.log.1`) | `$XDG_DATA_HOME/simple_organizer/error.log` (`error.log.1`) |
+| Single-instance lock | `%APPDATA%\simple_organizer\instance.lock` | `$XDG_DATA_HOME/simple_organizer/instance.lock` |
+| Backups of damaged files | `rules_corrupt_<time>.json`, `staging_manifest_corrupt_<time>.json` next to the original | same |
 
 On Linux, `$XDG_CONFIG_HOME` defaults to `~/.config` and `$XDG_DATA_HOME` to `~/.local/share`. If you set these variables after using v3.4.2 or older, the existing folders in the default locations keep being used so nothing gets lost — move them yourself if you want.
 
@@ -29,9 +31,11 @@ Unexpected errors are written to `error.log` with the full technical details (an
 
 ## History files
 
-- One file per run: `run_<number>_<time>.json`, automatic runs end in `_auto`. The highest number is the last run.
+- One file per run: `run_<number>_<time>.json`, automatic runs end in `_auto`. The highest number is the last run. Since v3.5.0 a run also records its folder (`folders`).
 - Undone runs are renamed to `undone_...` (the newest 20 are kept).
 - A `last_run.json` from v3.4.0 or older is migrated automatically.
+
+`instance.lock` is an empty file that keeps a second copy of the app from starting; it may be deleted while the app is closed. The `*_corrupt_*.json` backups are only kept so nothing is lost — delete them once you no longer need them.
 
 ## Starting fresh
 

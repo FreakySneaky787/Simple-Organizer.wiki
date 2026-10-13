@@ -9,10 +9,11 @@ Rules send files to a folder of your choice **before** the normal sorting by ext
 | Field | Example |
 |---|---|
 | **Name** | `Invoices` |
-| **Condition** | one of the conditions below |
-| **Value** | depends on the condition |
+| **Conditions** | one or more conditions (below) — **all** of them must match |
 | **Target folder** | `Invoices` or `Work/Reports` |
 | **Enabled** | on / off |
+
+**Add condition** adds another condition (up to 5); the **×** next to a condition removes it. Example: `extension` = `pdf` **and** `older_than_days` = `365` sends only PDFs that are older than a year.
 
 ## Conditions
 
@@ -44,6 +45,7 @@ A rule whose target is not allowed (e.g. from a hand-edited `rules.json`), or po
 - **Double-click** a rule (or **Edit**) to change it.
 - **↑ / ↓** change the order — remember, the first match wins.
 - **Delete** removes a rule after a confirmation.
+- Changing rules clears a preview that was made with the old rules — scan again.
 
 Rules do not use sub-categories: a rule's target folder is used as it is.
 
@@ -54,8 +56,9 @@ Rules do not use sub-categories: a rule's target folder is used as it is.
 | Keep invoices together | `name_pattern` | `*invoice*` | `Invoices` |
 | Big files somewhere separate | `min_size_mb` | `500` | `Large files` |
 | Archive what is older than a year | `older_than_days` | `365` | `Archive` |
+| Archive old PDFs only | `extension` + `older_than_days` | `pdf` + `365` | `Archive` |
 | Logs into one folder | `extension` | `log` | `Logs` |
 
 ## Where rules are stored
 
-In `rules.json` — see [[Data and Settings]]. If the file cannot be read for a moment (e.g. locked by a sync client), scans stop with a message instead of sorting without your rules. The file is read as UTF-8 (a byte order mark, as Notepad or PowerShell may write it, is fine). A damaged file — not valid JSON, or saved in another encoding — is backed up to `rules_corrupt_<time>.json`; if even that is impossible, the Rules tab refuses to save so the file is never overwritten.
+In `rules.json` — see [[Data and Settings]]. Further conditions are stored in `more_conditions` (only for rules that have them). Versions 3.4.1 – 3.4.5 ignore them, so a rule with several conditions would match more files there; 3.4.0 and older cannot read such a file at all. If the file cannot be read for a moment (e.g. locked by a sync client), scans stop with a message instead of sorting without your rules. The file is read as UTF-8 (a byte order mark, as Notepad or PowerShell may write it, is fine). A damaged file — not valid JSON, or saved in another encoding — is backed up to `rules_corrupt_<time>.json`; if even that is impossible, the Rules tab refuses to save so the file is never overwritten.

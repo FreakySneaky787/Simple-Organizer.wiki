@@ -2,7 +2,7 @@
 
 ## Windows 10 / 11
 
-1. Download `simple_organizer_windows_v3.4.5.zip` from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases).
+1. Download `simple_organizer_windows_v3.5.0.zip` from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 2. Extract the zip. It contains `simple_organizer.exe` and `README.md`.
 3. Double-click `simple_organizer.exe`. No installation is needed.
 4. If Windows Defender SmartScreen warns: right-click the exe → **Properties** → **Unblock**, or click **More info → Run anyway**. The exe is not code-signed yet.
@@ -68,7 +68,7 @@ Not supported.
 The `.sha256` file next to the zip on the Releases page contains the SHA-256 checksum of the **exe** (not of the zip):
 
 ```powershell
-Get-FileHash simple_organizer_windows_v3.4.5\simple_organizer.exe -Algorithm SHA256
+Get-FileHash simple_organizer_windows_v3.5.0\simple_organizer.exe -Algorithm SHA256
 ```
 
-Compare the printed hash with the content of `simple_organizer_windows_v3.4.5.sha256`.
+Compare the printed hash with the content of `simple_organizer_windows_v3.5.0.sha256`.

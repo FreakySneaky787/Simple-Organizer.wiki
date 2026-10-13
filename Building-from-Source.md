@@ -44,6 +44,16 @@ py -m PyInstaller --onefile --windowed --name simple_organizer ^
 
 The result is in `dist/`. `icon.png` and `icon.ico` are part of the repository; without them the app still works and draws its own window icon.
 
+## Tests
+
+The regression tests of every release are in `tests/` — core suites without a window and GUI suites that drive the real app. They use temporary folders and a temporary `APPDATA` only:
+
+```bat
+py tests\run_all.py
+```
+
+They are written for Windows. GitHub Actions runs them on every push with Python 3.11 and the newest Python.
+
 ## Drag and drop
 
 Dropping a folder (or a file, to use its folder) onto the path field needs the Tcl extension **tkdnd**. The easiest way is `pip install tkinterdnd2`, which bundles it. Without it, the feature is simply off and the tooltip does not mention it.

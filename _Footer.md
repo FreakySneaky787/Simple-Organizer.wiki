@@ -1,1 +1,1 @@
-Simple Organizer · MIT License · This wiki describes v3.4.5 · [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases) · [Issues](https://github.com/FreakySneaky787/Simple-Organizer/issues)
+Simple Organizer · MIT License · This wiki describes v3.5.0 · [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases) · [Issues](https://github.com/FreakySneaky787/Simple-Organizer/issues)

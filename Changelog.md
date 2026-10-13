@@ -2,6 +2,23 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.5.0 — Feature release
+
+Fixes #65 – #76, adds #77 – #80.
+
+- **Don't move**: keep single files where they are (Preview: `Space`, `Delete` or right-click) — also in later scans and automatic runs of the folder
+- **Filter and sort** the Preview (`Ctrl+F`, click a column heading)
+- **Rules with several conditions** — all must match
+- **Export CSV** of the scan result (Excel-friendly; file names are never read as formulas)
+- History shows the **folder** of every run and can open it; Undo last names the run it undoes
+- After an undo, Auto-organize can be paused so it does not sort the files again
+- An unplugged drive at start no longer makes Auto-organize switch to Downloads
+- Changing scan options or rules clears an outdated preview
+- Files removed after the scan are skipped, not errors; no empty folders after failed moves or commits; readable error texts
+- "Open destination folder" only when the folder exists; corrected tooltip and Commit text
+- About twice as fast to start; `Ctrl+1`–`Ctrl+4`, `F5`
+- Regression tests in the repository, GitHub Actions on Windows (Python 3.11 and newest)
+
 ## v3.4.5 — Bug-fix release
 
 Fixes #52 – #64.
