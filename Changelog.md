@@ -2,6 +2,17 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.5.1 — Bug-fix release
+
+Fixes #81 – #86.
+
+- **Don't move** is saved with the settings and kept after a restart — automatic runs no longer move those files (#82)
+- Duplicates are only trashed if the kept copy still has the **same content** (SHA-256), not just the same size; a hard link is not a second copy (#86)
+- History, staging list and settings are flushed to disk before they replace the old file, so a power cut cannot leave them empty (#83)
+- A file without extension named like a category folder (`Others`, `Documents`) is moved first instead of blocking the folder; Undo restores its name (#81)
+- Scanning a folder named like a category (`Downloads/Images`) no longer plans `Images/Images` — those files are already in place (#84)
+- Recursive scans skip the target folders of enabled rules, like the category folders (#85)
+
 ## v3.5.0 — Feature release
 
 Fixes #65 – #76, adds #77 – #80.

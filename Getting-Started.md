@@ -14,7 +14,7 @@ Changed your mind? **Undo last** (`Ctrl+Z`) puts every file back where it was �
 
 | Action | How |
 |---|---|
-| **Keep a file where it is** | Select it (or several with `Ctrl`/`Shift`+click) and press `Space` or `Delete`, or right-click → **Don't move**. The row turns grey; do the same again (**Move again**) to undo. Organize moves only the other files. The choice is kept for later scans of the folder — automatic runs leave those files alone too — until you pick another folder or close the app. |
+| **Keep a file where it is** | Select it (or several with `Ctrl`/`Shift`+click) and press `Space` or `Delete`, or right-click → **Don't move**. The row turns grey; do the same again (**Move again**) to undo. Organize moves only the other files. The choice is kept for later scans of the folder — automatic runs leave those files alone too, also after a restart — until you pick another folder. |
 | **Find files** | Type into the search field above the list (`Ctrl+F`). It matches the file name, category and destination; `Esc` clears it. Filtering only changes what you see — Organize still moves every file not set to *Don't move*. |
 | **Sort** | Click a column heading; click again to reverse. |
 | **Export** | **Export CSV…** saves the scan result (status, file, category, source and destination folder, size). It opens directly in Excel or LibreOffice. |

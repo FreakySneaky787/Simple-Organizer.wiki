@@ -8,7 +8,7 @@ Sidebar → **Auto-organize** → **Run on a schedule**, and set **Every … min
 
 - It only runs while Simple Organizer is open. It is not a background service.
 - The first run happens one interval after you turn it on (or start the app).
-- It uses the current scan options and, if enabled, staging mode. Files you set to **Don't move** in the Preview stay where they are (until you pick another folder or close the app).
+- It uses the current scan options and, if enabled, staging mode. Files you set to **Don't move** in the Preview stay where they are — also after a restart — until you pick another folder.
 
 ## When a run waits or is skipped
 

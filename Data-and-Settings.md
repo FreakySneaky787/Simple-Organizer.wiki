@@ -43,4 +43,4 @@ Close Simple Organizer and delete the `simple_organizer` folder shown above. **C
 
 ## Safe writing
 
-All of these files are written atomically: a crash or power cut leaves either the old or the new version, never a half-written file.
+All of these files are written atomically: a crash or power cut leaves either the old or the new version, never a half-written file. Since v3.5.1 the data is flushed to disk before the old file is replaced, so it cannot be empty after a power cut either.
