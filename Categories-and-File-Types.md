@@ -51,9 +51,9 @@ The log shows how many files were left alone after each scan.
 
 ## When a category folder cannot be used
 
-A file without extension that has the name of a category folder (`Documents`, `Others`) is part of the scan: it is moved to `Others` **first**, so the folder can be created (since v3.5.1). Undo puts it back under its old name.
+A file without extension that has the name of a category folder (`Documents`, `Others`) is part of the scan: it is moved to `Others` **first**, so the folder can be created (since v3.5.1). If several such files are in each other's way (`Documents` and `Others`), they are moved in the right order (since v3.5.2). Undo puts them back under their old names.
 
 The scan reports a target folder once, and plans no files for it, when
 
-- a **file** with the folder's name exists that is not moved itself (e.g. a download still in progress) — rename or move that file, or
+- a **file** with the folder's name exists that is not moved itself (e.g. a download still in progress) — rename or move that file. If you set such a file to **Don't move** after the scan, Organize reports the folder once and leaves its files in place; or
 - the folder is a **link or junction pointing outside** the scanned folder — files would end up somewhere else, possibly on another drive.

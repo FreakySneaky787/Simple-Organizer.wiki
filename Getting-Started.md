@@ -53,7 +53,7 @@ Shortcuts also work with Caps Lock on. They do nothing while a task is running o
 
 ## Good to know
 
-- **Nothing is deleted or overwritten.** If a file with the same name already exists in the destination, the moved file gets a `_1`, `_2` … suffix.
+- **Nothing is deleted or overwritten.** If a file with the same name already exists in the destination, the moved file gets a `_1`, `_2` … suffix before the extension (`report_1.pdf`, `backup_1.tar.gz`).
 - **One task at a time.** While a scan or move is running, all other buttons are disabled.
 - **Closing during a task** waits until the task has finished, so no file is left without an undo record.
 - Some files are **never moved**: system files, shortcuts, Office and LibreOffice lock files and downloads that are still running — see [[Categories and File Types]].

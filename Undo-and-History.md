@@ -21,7 +21,7 @@ Runs can be undone **in any order**: if a newer run moved a file again, Undo fol
 
 ## Good to know
 
-- **Name conflicts** — if a file with the same name has appeared in the original place, the restored file gets a `_1`, `_2` … suffix.
+- **Name conflicts** — if a file with the same name has appeared in the original place, the restored file gets a `_1`, `_2` … suffix before the extension (`report_1.pdf`, `backup_1.tar.gz`).
 - **Files that cannot be restored** (e.g. open in another program) stay in the history entry. Fix the cause and undo the same run again.
 - **Missing files** — a file you deleted or moved yourself after the run is skipped and named in the log.
 - **Empty folders** — category folders created by the run are removed again if they are empty after the undo.

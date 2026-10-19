@@ -2,6 +2,19 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.5.2 — Bug-fix release
+
+Fixes #91 – #99.
+
+- Several files named like category folders (`Documents`, `Others`) are moved in the order they need (#91)
+- A blocking file set to **Don't move** gives one clear message per folder instead of an error per file; staged files stay staged until it is gone (#92)
+- A scanned folder named like a rule's target folder (`New`) keeps its files in place instead of planning `New/New` (#93)
+- Windows: recursive scans recognise category folders in any case (`images`) (#94)
+- Name conflicts keep compressed tar extensions: `backup_1.tar.gz` (#95)
+- Filename patterns: only `*` and `?` are wildcards; brackets match themselves (#96)
+- Linux: file names that are not valid UTF-8 work in **Export CSV** and the built-in Trash (#97, #98)
+- Undo keeps track of a file named like its own folder (`Others/Others`) even if moving it back fails (#99)
+
 ## v3.5.1 — Bug-fix release
 
 Fixes #81 – #86.

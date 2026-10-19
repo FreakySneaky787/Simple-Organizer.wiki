@@ -20,7 +20,7 @@ Rules send files to a folder of your choice **before** the normal sorting by ext
 | Condition | Value example | Matches |
 |---|---|---|
 | `extension` | `pdf`, `tar.gz` | Files with that extension (multi-part extensions work). `.pdf` and `*.pdf` mean the same; one extension per rule |
-| `name_pattern` | `invoice_*.pdf`, `*.log` | Wildcard match on the file name, case-insensitive |
+| `name_pattern` | `invoice_*.pdf`, `*.log` | Wildcard match on the file name, case-insensitive. `*` is any text, `?` one character; everything else, also `[` and `]`, matches itself (since v3.5.2) |
 | `min_size_mb` | `100` | Files of at least 100 MB |
 | `max_size_mb` | `10` | Files of at most 10 MB |
 | `older_than_days` | `365` | Not modified for at least a year |

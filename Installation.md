@@ -2,7 +2,7 @@
 
 ## Windows 10 / 11
 
-1. Download `simple_organizer_windows_v3.5.1.zip` from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases).
+1. Download `simple_organizer_windows_v3.5.2.zip` from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 2. Extract the zip. It contains `simple_organizer.exe` and `README.md`.
 3. Double-click `simple_organizer.exe`. No installation is needed.
 4. If Windows Defender SmartScreen warns: right-click the exe → **Properties** → **Unblock**, or click **More info → Run anyway**. The exe is not code-signed yet.
@@ -21,10 +21,10 @@ Simple Organizer runs only once at a time. Starting it a second time brings the 
 
 ### Debian, Ubuntu, Simple OS — the .deb package
 
-Since v3.5.0 every release has a Debian package (`simple-organizer_3.5.1_all.deb`, plus its `.sha256`). It needs Debian 12 / Ubuntu 22.04 or newer and installs `python3-tk` along with it:
+Since v3.5.0 every release has a Debian package (`simple-organizer_3.5.2_all.deb`, plus its `.sha256`). It needs Debian 12 / Ubuntu 22.04 or newer and installs `python3-tk` along with it:
 
 ```bash
-sudo apt install ./simple-organizer_3.5.1_all.deb
+sudo apt install ./simple-organizer_3.5.2_all.deb
 ```
 
 Simple Organizer is then in the app menu (*Utilities*) and starts with `simple-organizer`. To update, install the newer package the same way; to remove it: `sudo apt remove simple-organizer` (your settings, rules and history stay in your home folder, see [[Data and Settings]]). It works the same way on **Simple OS**.
@@ -80,7 +80,7 @@ Not supported.
 The `.sha256` file next to the zip on the Releases page contains the SHA-256 checksum of the **exe** (not of the zip):
 
 ```powershell
-Get-FileHash simple_organizer_windows_v3.5.1\simple_organizer.exe -Algorithm SHA256
+Get-FileHash simple_organizer_windows_v3.5.2\simple_organizer.exe -Algorithm SHA256
 ```
 
-Compare the printed hash with the content of `simple_organizer_windows_v3.5.1.sha256`.
+Compare the printed hash with the content of `simple_organizer_windows_v3.5.2.sha256`.

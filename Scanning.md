@@ -17,7 +17,7 @@ Values outside the allowed range are corrected automatically; an empty field fal
 
 Changing an option after a scan clears the preview (the limits only for recursive scans) — scan again, so Organize never uses an outdated plan.
 
-If the scanned folder is itself named like a category (e.g. `Downloads/Images`), its files of that category are already in place — nothing is moved to `Images/Images`. Sub-categories go directly below it (`Images/Photos`).
+If the scanned folder is itself named like a category (e.g. `Downloads/Images`), its files of that category are already in place — nothing is moved to `Images/Images`. Sub-categories go directly below it (`Images/Photos`). The same applies to the target folder of a rule (since v3.5.2): scanning `New` with a rule "→ `New`" leaves its files in place.
 
 ## Recursive scans
 
@@ -25,7 +25,7 @@ With **Scan subdirectories**, files from all sub-folders are moved into the cate
 
 A recursive scan never enters:
 
-- the category folders directly inside the scanned folder (`Images`, `Documents`, …) — they hold already organised files;
+- the category folders directly inside the scanned folder (`Images`, `Documents`, …) — they hold already organised files. On Windows the case does not matter (`images` counts too);
 - the target folders of your enabled [[Rules]] (since v3.5.1) — for the same reason;
 - **Git repositories** (folders containing `.git`) — they are left alone as a whole;
 - `.git`, `.cache`, `.local`, `node_modules`;
