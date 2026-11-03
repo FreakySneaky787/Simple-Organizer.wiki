@@ -8,7 +8,7 @@ Every organise run (and every committed staging run) is recorded, so it can be r
 
 ## Undo an older run
 
-**History…** lists the undoable runs, newest first, with date and time (local time), number of files and **folder**. All folders share one history, so the folder column tells the runs apart; **Open folder** opens it. Automatic runs from [[Auto-Organize]] are marked *automatic*. Select a run and press **Undo selected** (or double-click it), then confirm.
+**History…** lists the undoable runs, newest first, with date and time (local time; the year is shown for runs from an earlier year), number of files and **folder**. All folders share one history, so the folder column tells the runs apart; **Open folder** opens it. Automatic runs from [[Auto-Organize]] are marked *automatic*. Select a run and press **Undo selected** (or double-click it), then confirm.
 
 Runs can be undone **in any order**: if a newer run moved a file again, Undo follows the file to where it is now and restores it to its original place.
 

@@ -2,6 +2,16 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.5.3 — Bug-fix release
+
+Fixes #90, #101, #102, #104, #105.
+
+- **Don't move** is kept per folder: picking the same folder again, or another folder and back, no longer clears it; entries of deleted files are dropped at the next scan (#101)
+- Automatic runs no longer switch to the Preview and Log tabs, and they skip a run while a manual scan that was not organised yet is shown (#105)
+- A file named like the first folder of a nested rule target (`Work` → `Work/Archive`) is no longer left as `Work.organizing` when the move fails; Undo gives it its own name back (#104)
+- Windows: Undo gives a file named like a category folder in another case (`others`) its own name back instead of `others_1` (#102)
+- History shows the year for runs from an earlier year (#90)
+
 ## v3.5.2 — Bug-fix release
 
 Fixes #91 – #99.
