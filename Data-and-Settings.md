@@ -21,9 +21,11 @@ Tip (Windows): type `%APPDATA%\simple_organizer` into the Explorer address bar.
 
 ## What is remembered
 
-Last folder, theme, all scan options, staging mode, sub-categories, schedule state and interval, confirmed *unusual* folders, window size and maximised state, and on Windows the window position. If the monitor changed, the window is moved and shrunk to fit.
+Last folder, theme, all scan options, staging mode, sub-categories, schedule state and interval, **Remove emptied folders**, **Keep running when closed**, confirmed *unusual* folders, window size and maximised state, and on Windows the window position. If the monitor changed, the window is moved and shrunk to fit.
 
 Damaged or hand-edited values (e.g. `"max_depth": "x"`) fall back to the defaults instead of stopping the app.
+
+**Start at login** is not stored in `settings.json`: it is the startup entry itself (Windows: a per-user startup entry; Linux: `~/.config/autostart/simple-organizer.desktop`). Untick it, or delete that entry, to turn it off.
 
 ## error.log
 

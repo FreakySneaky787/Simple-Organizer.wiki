@@ -12,6 +12,7 @@ A scan only plans — nothing is moved until you press **Organize**. The **Previ
 | **Max depth** | 5 (1–50) | How many folder levels a recursive scan goes down |
 | **Max folders** | 10 000 (100–500 000) | The scan stops after this many folders |
 | **Timeout** | 30 s (5–300 s) | Time limit for collecting files |
+| **Remove emptied folders** | on | After a recursive run, remove the sub-folders it left empty (since v3.6.0, see below) |
 
 Values outside the allowed range are corrected automatically; an empty field falls back to the last valid value. All options are remembered.
 
@@ -34,6 +35,10 @@ A recursive scan never enters:
 - `/proc` and `/sys` on Linux;
 - Simple Organizer's own data folders.
 
+### Emptied folders are removed (since v3.6.0)
+
+After moving `Project/deep/r.pdf`, the empty `Project/deep/` and `Project/` are removed. They are recorded in the History, and **Undo re-creates them**. Never removed: the scanned folder itself, folders the run created, folders that were already empty before, and folders that still hold anything (also hidden files). Turn it off with **Remove emptied folders**.
+
 If a limit (depth, folder count, timeout) stops the scan, the log says so — files in the remaining folders are simply not part of this run.
 
 ## Unusual folders
@@ -51,6 +56,10 @@ Your answer is remembered for that folder — also for [[Auto-Organize]].
 ## Folders that are never organised
 
 Simple Organizer refuses to scan its own settings, history and staging folders (see [[Data and Settings]]) and, when run from source, its program folder. The folder that merely contains `simple_organizer.exe` is organised normally — only the exe itself is skipped.
+
+## Cancel (since v3.6.0)
+
+While a scan or Organize is running, a **Cancel** button appears next to the progress bar. The run stops after the current file. Files moved until then are in the History and can be undone as usual. Closing the window (or `Ctrl+Q`) during a run cancels it the same way.
 
 ## Large folders
 

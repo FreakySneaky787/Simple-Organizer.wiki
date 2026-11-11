@@ -6,10 +6,22 @@ Auto-organize scans and organises the selected folder on a fixed interval — **
 
 Sidebar → **Auto-organize** → **Run on a schedule**, and set **Every … minutes** (1–1440; the −/+ buttons step by 15). The card below shows the state, e.g. *Active, runs every 60 min*.
 
-- It only runs while Simple Organizer is open. It is not a background service.
+- It runs while Simple Organizer is running — with the window open, or hidden in the tray (see *Background and start at login* below).
 - The first run happens one interval after you turn it on (or start the app).
 - It uses the current scan options and, if enabled, staging mode. Files you set to **Don't move** in the Preview stay where they are — also after a restart and after switching to another folder and back.
 - It does not switch tabs: you can keep working in Rules, History or Duplicates. The log, the status bar and a notification report the run.
+
+## Background and start at login (since v3.6.0)
+
+Sidebar → **Background**:
+
+- **Keep running when closed** — closing the window hides Simple Organizer in the system tray, and Auto-organize keeps going. The tray menu has **Open**, **Organize now**, **Auto-organize** (on/off) and **Quit**. `Ctrl+Q` always quits. Starting the app again brings its window back.
+- **Start at login** — the app starts in the background when you log in.
+  - Windows: a per-user startup entry, no administrator rights needed; it also shows in Task Manager → Startup apps.
+  - Linux: `~/.config/autostart/simple-organizer.desktop` (GNOME, KDE, Xfce, Cinnamon, Simple OS).
+  - The checkbox shows the real state, so removing the entry elsewhere unticks it.
+
+Both are off by default. Without a tray (some Linux desktops) closing the window minimises it instead. On GNOME the tray needs the AppIndicator extension (preinstalled on Ubuntu).
 
 ## When a run waits or is skipped
 

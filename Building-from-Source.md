@@ -1,6 +1,6 @@
 # Building from Source
 
-Simple Organizer uses only the Python standard library.
+Simple Organizer uses only the Python standard library — except the tray icon (since v3.6.0), which needs `pystray` and `Pillow`. Without them the app runs normally, only without the tray.
 
 ## Requirements
 
@@ -8,6 +8,7 @@ Simple Organizer uses only the Python standard library.
   - Fedora / Bazzite: `sudo dnf install python3-tkinter`
   - Debian / Ubuntu: `sudo apt install python3-tk`
   - Windows: the python.org installer includes Tkinter
+- For the tray icon: `pip install pystray pillow` (bundled in the Windows exe)
 - Optional: [`tkinterdnd2`](https://pypi.org/project/tkinterdnd2/) for drag-and-drop of folders onto the path field
 
 ## Run from source

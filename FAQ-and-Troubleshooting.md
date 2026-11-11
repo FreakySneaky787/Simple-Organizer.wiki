@@ -12,7 +12,7 @@ Press **Undo last** (`Ctrl+Z`), or pick the run in **History…**. See [[Undo an
 Yes. The exe itself is never moved; everything else in the folder is organised normally.
 
 **Does it need internet or run in the background?**
-No internet at all. [[Auto-Organize]] only runs while the window is open.
+No internet at all. Since v3.6.0 it can keep running in the system tray when you close the window, and start at login — both are off by default, see [[Auto-Organize]].
 
 ## "Why wasn't my file moved?"
 
@@ -60,6 +60,9 @@ The exe is not code-signed. Right-click → **Properties** → **Unblock**, or *
 Network drives have no Recycle Bin, so Simple Organizer leaves those files in place instead of deleting them permanently.
 
 ## Linux
+
+**There is no tray icon / closing the window only minimises it.**
+The tray needs `pystray` and `Pillow` (the .deb recommends them) and a desktop with a tray. On GNOME install the AppIndicator extension. Without a tray, closing the window minimises it instead of hiding it.
 
 **Is there a Linux binary?**
 Not on GitHub at the moment — run from source or build it yourself. See [[Installation]] and [[Building from Source]].

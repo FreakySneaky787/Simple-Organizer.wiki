@@ -2,7 +2,7 @@
 
 Simple Organizer sorts the files in a folder (for example **Downloads** or the **Desktop**) into category folders such as `Images`, `Documents` or `Videos` — safely: nothing is ever deleted or overwritten, and every run can be undone.
 
-> This wiki describes **v3.5.3**. Download the latest version from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases).
+> This wiki describes **v3.6.0**. Download the latest version from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
 ## Start here
 
@@ -21,8 +21,8 @@ Simple Organizer sorts the files in a folder (for example **Downloads** or the *
 | [[Rules]] | Your own sorting rules by extension, name, size or age |
 | [[Staging Mode]] | Preview moves in a staging area, then Commit or Revert |
 | [[Undo and History]] | Undo the last run or any older one |
-| [[Auto-Organize]] | Organise a folder automatically on a schedule |
-| [[Duplicates]] | Find byte-identical files and move them to the Trash |
+| [[Auto-Organize]] | Organise a folder automatically on a schedule, in the background and from login |
+| [[Duplicates]] | Find byte-identical files, also copies of files you already sorted, and move them to the Trash |
 
 ## Reference
 

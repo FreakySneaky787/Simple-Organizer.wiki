@@ -2,6 +2,18 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.6.0 — Feature release (the last one)
+
+Closes #87, #88, #89. Simple Organizer is now **feature-complete**: future versions fix bugs only.
+
+- **Cancel** a running scan or Organize; files moved so far stay undoable (#89) — see [[Scanning]]
+- **Emptied folders are removed** after recursive runs, and Undo re-creates them; option **Remove emptied folders**, on by default (#87)
+- **Duplicates of files you already sorted**: new downloads are compared with your category and rule folders (#88) — see [[Duplicates]]
+- **Keep running when closed**: the app stays in the system tray and Auto-organize keeps going — see [[Auto-Organize]]
+- **Start at login** on Windows and Linux
+- The Debian package recommends the tray packages; the Windows exe bundles them
+- New test suites `test_v360.py` and `test_gui_v360.py`
+
 ## v3.5.3 — Bug-fix release
 
 Fixes #90, #101, #102, #104, #105.

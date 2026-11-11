@@ -2,6 +2,10 @@
 
 Every scan also looks for **byte-identical files** in the scanned files. The **Duplicates** tab shows them in groups.
 
+## Copies of files you already sorted (since v3.6.0)
+
+The top-level files of a scan are also compared with the files in your category and rule folders. A new download like `cv (1).pdf` is reported as a copy of `Documents/cv.pdf` instead of being sorted in as a second copy. The sorted copy is listed first in its group. Groups that only contain files you already sorted are not reported.
+
 ## How duplicates are found
 
 1. Files are grouped by size (cheap).
