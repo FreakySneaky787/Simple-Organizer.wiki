@@ -14,6 +14,33 @@ Yes. The exe itself is never moved; everything else in the folder is organised n
 **Does it need internet or run in the background?**
 No internet at all. Since v3.6.0 it can keep running in the system tray when you close the window, and start at login — both are off by default, see [[Auto-Organize]].
 
+## Project and plans
+
+**What is planned next?**
+Simple Organizer is **feature-complete since v3.6.0**: new releases fix bugs only, while the developer focuses on [Simple OS](https://github.com/FreakySneaky787/Simple-OS). What may still come is packaging and maintenance work, not new features:
+
+- Flatpak / AppImage packages for Linux
+- a code-signed Windows exe
+- running the test suites on Linux in GitHub Actions
+
+**Is the project abandoned?**
+No. Bug reports are still read and fixed, and pull requests are welcome — answers may just take a little longer.
+
+**Can I still suggest a feature?**
+You can open an [issue](https://github.com/FreakySneaky787/Simple-Organizer/issues), but new features are unlikely to be added. Many wishes can already be covered with [[Rules]] (by extension, name, size or age) and [[Auto-Organize]].
+
+**Will there be a macOS version?**
+No, macOS is not supported. Simple Organizer runs on Windows 10/11 and Linux.
+
+**Is it free?**
+Yes — free and open source under the MIT License. No account, no ads, no telemetry, no internet connection.
+
+**How do I update?**
+Download the new version from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases): replace the exe on Windows, or install the new `.deb` on Debian/Ubuntu. Settings, rules and history are kept — see [[Installation]]. There is no automatic update check.
+
+**Which version do I have?**
+It is shown in the window title and at the top of the sidebar (e.g. `v3.6.0`). What changed in each version is in the [[Changelog]].
+
 ## "Why wasn't my file moved?"
 
 Check the **Log** tab after the scan — skipped files are counted there. Common reasons:
