@@ -26,7 +26,7 @@ python3 -m venv .venv
 source .venv/bin/activate         # Linux
 # .venv\Scripts\activate          # Windows
 
-pip install pyinstaller
+pip install pyinstaller pystray pillow   # pystray + Pillow: the tray icon
 ```
 
 Linux:
@@ -43,7 +43,7 @@ py -m PyInstaller --onefile --windowed --name simple_organizer ^
     --add-data "icon.png;." --icon icon.ico main.py
 ```
 
-The result is in `dist/`. `icon.png` and `icon.ico` are part of the repository; without them the app still works and draws its own window icon.
+The result is in `dist/`. PyInstaller finds the pystray backends and Pillow by itself – check that `pystray._win32` (Windows) is listed in `build/simple_organizer/PYZ-00.toc` if the tray is missing in the exe. `icon.png` and `icon.ico` are part of the repository; without them the app still works and draws its own window icon.
 
 ## Debian package
 

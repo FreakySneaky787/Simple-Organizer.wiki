@@ -2,6 +2,18 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.6.1 — Bug-fix release
+
+Fixes #108 – #114, found in a code review of v3.6.0 – mostly the background mode.
+
+- **Linux:** the tray menu works with the AppIndicator and GTK tray (GNOME, Simple OS) (#108)
+- While the window is hidden in the tray, messages appear as system notifications; an error no longer opens an invisible dialog that held back every later automatic run – it is shown when you open the window (#109)
+- Quit with a dialog open no longer makes the close button quit later instead of going to the tray (#110)
+- Cancel during the last file no longer reports a finished run as cancelled; errors of a cancelled run are reported (#111)
+- Duplicates of sorted files: files inside the sorted folders that only match each other in size are no longer hashed on every scan (#112)
+- Start at login is no longer moved to every copy of the app you start; it is repaired only when its program is gone (#114)
+- Build steps for the exe install `pystray` and `Pillow` (#113)
+
 ## v3.6.0 — Feature release (the last one)
 
 Closes #87, #88, #89. Simple Organizer is now **feature-complete**: future versions fix bugs only.

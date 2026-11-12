@@ -17,9 +17,7 @@ No internet at all. Since v3.6.0 it can keep running in the system tray when you
 ## Project and plans
 
 **What is planned next?**
-Simple Organizer is **feature-complete since v3.6.0**: new releases fix bugs only, while the developer focuses on [Simple OS](https://github.com/FreakySneaky787/Simple-OS). The next release is **v3.6.1**, a bug-fix release mostly for the background mode (tray) – see the [v3.6.1 milestone](https://github.com/FreakySneaky787/Simple-Organizer/milestone/3) (#108 – #114). Known problems in v3.6.0: on some Linux desktops the tray menu may not react (#108), and while the window is hidden in the tray, messages are not shown (#109) – open the window from the tray or start the app again.
-
-What may still come later is packaging and maintenance work, not new features:
+Simple Organizer is **feature-complete since v3.6.0**: new releases fix bugs only, while the developer focuses on [Simple OS](https://github.com/FreakySneaky787/Simple-OS). Bug-fix releases when bugs are reported – the latest is v3.6.1, which fixed the background mode (see the [[Changelog]]). Besides that, what may still come is packaging and maintenance work, not new features:
 
 - Flatpak / AppImage packages for Linux
 - a code-signed Windows exe
