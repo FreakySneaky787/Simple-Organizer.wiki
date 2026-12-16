@@ -17,7 +17,7 @@ No internet at all. Since v3.6.0 it can keep running in the system tray when you
 ## Project and plans
 
 **What is planned next?**
-Simple Organizer is **feature-complete since v3.6.0**: new releases fix bugs only, while the developer focuses on [Simple OS](https://github.com/FreakySneaky787/Simple-OS). Bug-fix releases when bugs are reported – the latest is v3.6.1, which fixed the background mode (see the [[Changelog]]). Besides that, what may still come is packaging and maintenance work, not new features:
+Simple Organizer is **feature-complete since v3.6.0**: new releases fix bugs only, while the developer focuses on [Simple OS](https://github.com/FreakySneaky787/Simple-OS). Bug-fix releases when bugs are reported – the latest is v3.6.2, with fixes for settings, Undo and the background mode (see the [[Changelog]]). Besides that, what may still come is packaging and maintenance work, not new features:
 
 - Flatpak / AppImage packages for Linux
 - a code-signed Windows exe
@@ -39,7 +39,7 @@ Yes — free and open source under the MIT License. No account, no ads, no telem
 Download the new version from the [Releases page](https://github.com/FreakySneaky787/Simple-Organizer/releases): replace the exe on Windows, or install the new `.deb` on Debian/Ubuntu. Settings, rules and history are kept — see [[Installation]]. There is no automatic update check.
 
 **Which version do I have?**
-It is shown in the window title and at the top of the sidebar (e.g. `v3.6.0`). What changed in each version is in the [[Changelog]].
+It is shown in the window title and at the top of the sidebar (e.g. `v3.6.2`). What changed in each version is in the [[Changelog]].
 
 ## "Why wasn't my file moved?"
 

@@ -28,7 +28,7 @@ Both are off by default. Without a tray (some Linux desktops) closing the window
 | Situation | What happens |
 |---|---|
 | Another task is running or a dialog is open | The run waits and starts as soon as everything is free |
-| The Preview shows a manual scan that you have not organised yet | The run is skipped (with a line in the log) so your scan is not replaced; the next interval tries again. Organise the scan or scan again to let runs continue. |
+| The Preview shows a manual scan that you have not organised yet | The run is skipped so your scan is not replaced; the card shows **Waiting: the Preview shows a scan that was not organised yet**, and a notification appears once. **Organize now** in the tray says why it did nothing. The next interval tries again; organise the scan or scan again to let runs continue. |
 | The computer was asleep | Missed runs are skipped, not repeated one after the other |
 | The folder cannot be found (drive unplugged, network disconnected — also when the app starts) | The card shows **Paused: the folder was not found**, a notification appears once; it continues when the folder is back. The folder is never swapped for another one. |
 | The folder is an *unusual* folder (drive root, home folder, `C:\Users`, system folder, Git repository) that you have not confirmed yet | The card shows **Paused: this folder needs one manual scan and confirmation first**; scan it once by hand and confirm — the answer is remembered |

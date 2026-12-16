@@ -13,7 +13,7 @@
 | Staging list | `%APPDATA%\simple_organizer\staging_manifest.json` | `$XDG_DATA_HOME/simple_organizer/staging_manifest.json` |
 | Error report | `%APPDATA%\simple_organizer\error.log` (older part: `error.log.1`) | `$XDG_DATA_HOME/simple_organizer/error.log` (`error.log.1`) |
 | Single-instance lock | `%APPDATA%\simple_organizer\instance.lock` | `$XDG_DATA_HOME/simple_organizer/instance.lock` |
-| Backups of damaged files | `rules_corrupt_<time>.json`, `staging_manifest_corrupt_<time>.json` next to the original | same |
+| Backups of damaged files | `settings_corrupt_<time>.json`, `rules_corrupt_<time>.json`, `staging_manifest_corrupt_<time>.json` next to the original | same |
 
 On Linux, `$XDG_CONFIG_HOME` defaults to `~/.config` and `$XDG_DATA_HOME` to `~/.local/share`. If you set these variables after using v3.4.2 or older, the existing folders in the default locations keep being used so nothing gets lost — move them yourself if you want.
 
@@ -24,6 +24,8 @@ Tip (Windows): type `%APPDATA%\simple_organizer` into the Explorer address bar.
 Last folder, theme, all scan options, staging mode, sub-categories, schedule state and interval, **Remove emptied folders**, **Keep running when closed**, confirmed *unusual* folders, window size and maximised state, and on Windows the window position. If the monitor changed, the window is moved and shrunk to fit.
 
 Damaged or hand-edited values (e.g. `"max_depth": "x"`) fall back to the defaults instead of stopping the app.
+
+If `settings.json` is damaged, it is kept as `settings_corrupt_<time>.json` and the app starts with default settings. If it is locked for a moment (a virus scanner or backup tool) and cannot be read, the app starts with default settings but never saves over the file in that session — restart the app to get your settings back (since v3.6.2).
 
 **Start at login** is not stored in `settings.json`: it is the startup entry itself (Windows: a per-user startup entry; Linux: `~/.config/autostart/simple-organizer.desktop`). Untick it, or delete that entry, to turn it off.
 
