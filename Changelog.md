@@ -2,6 +2,20 @@
 
 Full release notes and downloads: [Releases](https://github.com/FreakySneaky787/Simple-Organizer/releases).
 
+## v3.6.2 — Bug-fix release
+
+Fixes #115 – #128, found in a code review of v3.6.1.
+
+- A settings file that is locked for a moment or damaged is no longer replaced by the defaults; a damaged one is kept as `settings_corrupt_<time>.json` (#115)
+- A run that cannot be written to the history (disk full) is reported, instead of a later Undo undoing the run before it (#116)
+- Undo leaves a file alone that was replaced or changed after the run (#119)
+- A rule changed during Trash or Commit clears the outdated Preview (#117); Cancel just as an automatic scan finishes is no longer lost (#118)
+- **Linux:** a broken symbolic link in a target folder is no longer replaced (#120); a `%` or backslash in the program path no longer breaks the login entry (#128, fix by @jay23606 in #129)
+- Without a tray, messages and errors appear again after the window is restored from the taskbar (#121); a warning shown while hidden is no longer replaced by a later success (#122)
+- The tray's Auto-organize check mark follows the window (#123); the one-time tray hint appears on Windows (#124); Quit while the folder picker is open waits for it (#125)
+- Organize now and automatic runs say when they wait for an unorganised Preview; the sidebar shows "Waiting" (#126)
+- **Windows:** Start at login shows the right state after the entry was turned off in Task Manager, and ticking it again turns it back on (#127)
+
 ## v3.6.1 — Bug-fix release
 
 Fixes #108 – #114, found in a code review of v3.6.0 – mostly the background mode.
